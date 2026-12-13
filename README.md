@@ -30,6 +30,7 @@ Kulfi and paani puri have only 32 and 22 test images.
 
 - **What it confuses.** Chicken curry and kadai paneer are both
 orange-red gravy in a bowl; the difference is the protein, which is hard to see from a photo.
+Tacos and kaathi rolls can look similar depending on how they're presented, as can omelettes and butter naan. Similar shapes, colors, and camera angles can make these visually distinct dishes difficult to distinguish.
 
 ## Limitations
 Only knows these 34 dishes; a photo of anything else gets its nearest guess.

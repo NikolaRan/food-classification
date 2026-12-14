@@ -1,7 +1,7 @@
 # Food Classifier
 
 Fine-tuned ResNet18 that recognises 34 dishes, with an in-browser demo.
-**[Live demo](https://huggingface.co/spaces/<you>/<space>)**
+**[Live demo](https://huggingface.co/spaces/nikolaran2001/food_classification)**
 
 ## Results
 | Split | Loss* | Accuracy |
